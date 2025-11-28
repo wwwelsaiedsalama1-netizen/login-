@@ -1,0 +1,75 @@
+body{
+    background-image: url(20.jpg);
+    background-repeat:no-repeat ;
+    background-size: cover;
+    height:100vh ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.form{
+    background-color: #4b6b6b6d;
+    width: 450px;
+    height: 400px;
+    border-radius: 30px;
+}
+h1{
+    text-align: center;
+    color: rgb(196, 17, 103);
+    font-style: italic;
+}
+.input{
+  
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    gap: 20px;
+  padding-inline-start:120px ;
+}
+.username , .password {
+    width: 250px;
+    padding-inline-start:10px ;
+    height: 35px;
+    background-color: rgba(233, 209, 209, 0.827);
+    border-radius: 15px;
+    font-size: larger;
+    font-style: italic;
+    position: relative;
+    right: 20px;
+}
+.login-btn{
+    height: 30px;
+    width: 200px;
+    padding-inline-start:10px ;
+    position: relative;
+    top: 70px;
+    left: 10px;
+    background-color: rgb(132, 30, 30);
+    border-radius: 20px;
+}
+.link{
+    text-decoration: none;
+    position: relative;
+    right: 80px;
+    bottom: 15px;
+    color: black;
+}
+.link:hover {
+    color: rgb(209, 200, 200);
+}
+.link:active{
+    color: red;
+}
+.login-btn:active{
+    background-color: red;
+}
+.login-btn:hover{
+  color: azure;
+}
+
+   
+
+
+
+
